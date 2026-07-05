@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GenCode-Des</title>
+    <style>
+        tr,
+        td,
+        table,
+        th {
+            border: 2px solid black;
+            border-collapse: collapse;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <header>
+            <h1>GenCode-style</h1>
+            <h5><em>wear your styles with code</em></h5>
+            <nav>
+                <ul>
+                    <li><a href="">Home</a></li>
+                    <li><a href="products.html">Product</a></li>
+                    <li><a href="products details.html">Product details</a></li>
+                    <li><a href="contacts.html">Contact</a></li>
+                    <li><a href="">Cart</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <section>
+                <h2>The Catalogue</h2>
+                <p>Fresh drops, every Friday. <strong>Limited stock</strong>. <strong>No restocks</strong>.
+                    Ever. Showing <strong>8 products</strong></p>
+            </section>
+            <section>
+                <h2>Filterd By</h2>
+                <h3>Category</h3>
+                <ul>
+                    <li>
+                        <label for="T-Shirts">
+                            <input type="checkbox" id="T-Shirts" name="l">T-Shirts
+                        </label>
+                    </li>
+                    <li>
+                        <label for="Hoodies">
+                            <input type="checkbox" id="Hoodies" name="l">Hoodies
+                        </label>
+                    </li>
+                    <li>
+                        <label for="Cargo">
+                            <input type="checkbox" id="Cargo" name="l">Cargo Pants
+                        </label>
+                    </li>
+                    <li>
+                        <label for="Caps">
+                            <input type="checkbox" id="Caps" name="l">Caps
+                        </label>
+                    </li>
+
+                </ul>
+                <form action="">
+                    <h2>Price Rate (&#8377;)</h2>
+                    <label for="Min">Min:
+                        <input type="number" id="Min" placeholder="0" min="0">
+                    </label>
+                    <br>
+                    <label for="Max">Max:
+                        <input type="number" id="Max" placeholder="100" max="100">
+                    </label>
+
+                    <h3>Sort By</h3>
+                    <label for="sort">
+                        <select name="" id="sort">
+                            <option value="">most popular</option>
+                            <option value="">Price:Low to High</option>
+                            <option value="">Price:High to Low</option>
+                            <option value="">Newest collection</option>
+                        </select>
+                    </label>
+                    <br><br>
+                    <button>Apply Filters</button>
+                    <button>Clear all</button>
+
+                </form>
+
+            </section>
+            <section>
+                <h2>All products</h2>
+                
+                <article>
+                    <figure>
+                        <img src="image/product 1.jpg" alt="">
+                        <figcaption>Oversized Drop Tee Vol.3</figcaption>
+                    </figure>
+                    <h3>Oversized Drop Tee Vol.3</h3>
+                    <p>Category: T-Shirts</p>
+                    <p>Price: <strong>&#8377;&nbsp;799</strong> <s>&#8377;&nbsp; 1199</s> </p>
+                    <mark>30% off</mark>
+                    <br>
+                    <a href="">view Details</a>
+                    <button>Add to cart</button>
+                </article>
+                <article>
+                    <figure>
+                        <img src="image/product 2.jpg" alt="">
+                        <figcaption>Street Hoodie - Olive</figcaption>
+                    </figure>
+                    <h3>Street Hoodie - Olive</h3>
+                    <p>Category: Hoodies</p>
+                    <p>Price: <strong>&#8377;&nbsp;1499</strong> <s>&#8377;&nbsp; 1999</s></p>
+                    <mark>30% off</mark>
+                    <br>
+                    <a href="">View Details</a>
+                    <button>Add to cart</button>
+                </article>
+                <article>
+                    <figure>
+                        <img src="image/product 3.jpg" alt="">
+                        <figcaption>Utility Cargo - Beige</figcaption>
+                    </figure>
+                    <h3>Utility Cargo - Beige</h3>
+                    <p>Category: Cargo Pants</p>
+                    <p>Price: <strong>&#8377;&nbsp;1300</strong> <s>&#8377;&nbsp; 1699</s></p>
+                    <mark>30% off</mark>
+                    <br>
+                    <a href="">View more</a>
+                    <button>Add to Cart</button>
+                </article>
+                <article>
+                    <figure>
+                        <img src="image/product 4.jpg" alt="">
+                        <figcaption>TC 6-Panel Cap</figcaption>
+
+                    </figure>
+                    <h3>TC 6-Panel Cap</h3>
+                    <p>Category: Caps</p>
+                    <p>Price: <strong>&#8377;&nbsp;499</strong> <s>&#8377;&nbsp; 699</s></p>
+                    <mark>30% off</mark>
+                    <br>
+                    <a href="">View more</a>
+                    <button>Add to Cart</button>
+                </article>
+            </section>
+            <section>
+                <section id="compare">
+            <h2>Compare Our Bestsellers</h2>
+            <p>Not sure which to pick? Here is a side-by-side breakdown.</p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th colspan="4">Product Comparison - Top 3 Picks</th>
+                    </tr>
+                    <tr>
+                        <th>Feature</th>
+                        <th>Drop Tee Vol.3</th>
+                        <th>Street Hoodie</th>
+                        <th>Utility Cargo</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Using rowspan to group price and material rows -->
+                    <tr>
+                        <th rowspan="2">Pricing</th>
+                        <td>₹ 799</td>
+                        <td>₹ 1499</td>
+                        <td>₹ 1799</td>
+                    </tr>
+                    <tr>
+                        <td><s>₹ 1199</s></td>
+                        <td><s>₹ 1999</s></td>
+                        <td><s>₹ 2499</s></td>
+                    </tr>
+                    <tr>
+                        <th>Material</th>
+                        <td>100% Cotton</td>
+                        <td>80% Cotton, 20% Polyester</td>
+                        <td>100% Cotton Twill</td>
+                    </tr>
+                    <tr>
+                        <th>Available Sizes</th>
+                        <td>S, M, L, XL, XXL</td>
+                        <td>S, M, L, XL</td>
+                        <td>28, 30, 32, 34, 36</td>
+                    </tr>
+                    <tr>
+                        <th>Rating</th>
+                        <td>★★★★★ 4.9</td>
+                        <td>★★★★☆ 4.7</td>
+                        <td>★★★★☆ 4.6</td>
+                    </tr>
+                    <tr>
+                        <th>Free Delivery</th>
+                        <td>Yes (above ₹ 499)</td>
+                        <td>Yes (above ₹ 499)</td>
+                        <td>Yes (above ₹ 499)</td>
+                    </tr>
+                    <tr>
+                        <th>Best For</th>
+                        <td>Everyday wear</td>
+                        <td>Winter &amp; layering</td>
+                        <td>Street &amp; utility style</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+            </section>
+
+        </main>
+
+        <footer>
+            <br>
+            <p>&copy;2026 GenCode-style|| All rights are reserved</p>
+            <p>We the Style make the code</p>
+            <nav>
+                <ul>
+                    <li><a href="">Home</a></li>
+                    <li><a href="">Product</a></li>
+                    <li><a href="">ontact</a></li>
+                    <li><a href="">Privacy police </a></li>
+
+                </ul>
+            </nav>
+            <p><a href="">Instagram</a>|&nbsp;<a href="">X</a></p>
+        </footer>
+    </div>
+</body>
+
+</html>
